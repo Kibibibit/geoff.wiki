@@ -7,7 +7,7 @@
 >> [iOS](https://github.com/Kibibibit/geoff/wiki/Getting-Started#ios)
 ***
 ### [Libraries](https://github.com/Kibibibit/geoff/wiki/Libraries)
-> **Utils** <br/>
+> **[Utils](https://github.com/Kibibibit/geoff/wiki/Utils)** <br/>
 >> **Maths** <br/>
 
 >> **Networking** <br/>
