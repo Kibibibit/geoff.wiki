@@ -1,1 +1,0 @@
-For now refer to the readme, will update this in more detail later
