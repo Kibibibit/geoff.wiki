@@ -6,7 +6,7 @@
 >> [Android](https://github.com/Kibibibit/geoff/wiki/Getting-Started#android) <br/>
 >> [iOS](https://github.com/Kibibibit/geoff/wiki/Getting-Started#ios)
 ***
-### Libraries
+### [Libraries](https://github.com/Kibibibit/geoff/wiki/Libraries)
 > **Utils** <br/>
 >> **Maths** <br/>
 
