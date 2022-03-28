@@ -28,6 +28,11 @@
 >>> [GrpcUtils](https://github.com/Kibibibit/geoff/wiki/GrpcUtils) <br/>
 >>>> [API](https://github.com/Kibibibit/geoff/wiki/GrpcUtils#api) <br/>
 >>>
+>>> MayRest <br/>
+>>>
+>>> [StatusCode](https://github.com/Kibibibit/geoff/wiki/StatusCode) <br/>
+>>>> [API](https://github.com/Kibibibit/geoff/wiki/StatusCode#api) <br/>
+>>>
 >>> **Auth** <br/>
 >>
 >> **System** <br/>
