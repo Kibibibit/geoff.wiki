@@ -5,7 +5,9 @@
 > **[Install](https://github.com/Kibibibit/geoff/wiki/Getting-Started#install)**
 >> [Android](https://github.com/Kibibibit/geoff/wiki/Getting-Started#android) <br/>
 >> [iOS](https://github.com/Kibibibit/geoff/wiki/Getting-Started#ios) <br/>
->> [Keycloak](https://github.com/Kibibibit/geoff/wiki/Getting-Started#keycloak)
+>> [Keycloak](https://github.com/Kibibibit/geoff/wiki/Getting-Started#keycloak) <br/>
+
+> **[Setup](https://github.com/Kibibibit/geoff/wiki/Getting-Started#setup)**
 ***
 ### [Libraries](https://github.com/Kibibibit/geoff/wiki/Libraries)
 > **[Utils](https://github.com/Kibibibit/geoff/wiki/Utils)** <br/>
