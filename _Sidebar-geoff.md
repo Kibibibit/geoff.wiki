@@ -24,7 +24,7 @@
 >>> [RandomUtils](https://github.com/Kibibibit/geoff/wiki/RandomUtils) <br/>
 >>>> [API](https://github.com/Kibibibit/geoff/wiki/RandomUtils#api) <br/>
 >>
->> **Networking** <br/>
+>> **[Networking](https://github.com/Kibibibit/geoff/wiki/Networking)** <br/>
 >>> **Auth** <br/>
 >>
 >> **System** <br/>
