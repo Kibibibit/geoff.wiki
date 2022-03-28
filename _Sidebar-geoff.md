@@ -14,6 +14,8 @@
 >> [Alarm](https://github.com/Kibibibit/geoff/wiki/alarm) <br/>
 >>> [`Duration` Alarms](https://github.com/Kibibibit/geoff/wiki/alarm#duration-alarms) <br/>
 >>> [`DateTime` Alarms](https://github.com/Kibibibit/geoff/wiki/alarm#datetime-alarms) <br/>
+>>> [Tips and Tricks](https://github.com/Kibibibit/geoff/wiki/Alarm#tips-and-tricks) <br/>
+>>> [API](https://github.com/Kibibibit/geoff/wiki/Alarm#api) <br/>
 
 >> **Maths** <br/>
 
