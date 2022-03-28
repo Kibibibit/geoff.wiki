@@ -11,6 +11,7 @@
 ***
 ### [Libraries](https://github.com/Kibibibit/geoff/wiki/Libraries)
 > **[Utils](https://github.com/Kibibibit/geoff/wiki/Utils)** <br/>
+>> [Alarm](https://github.com/Kibibibit/geoff/wiki/alarm) <br/>
 >> **Maths** <br/>
 
 >> **Networking** <br/>
