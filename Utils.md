@@ -1,6 +1,6 @@
 The Utils library contains:
 
-- **Alarm:** A modification of the standard dart `Timer`, supporting being triggered at a specific `DateTime` as well as after a duration
+- **[Alarm](https://github.com/Kibibibit/geoff/wiki/alarm):** A modification of the standard dart `Timer`, supporting being triggered at a specific `DateTime` as well as after a duration
 
 And the following sub-libraries:
 
