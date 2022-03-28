@@ -12,6 +12,9 @@
 ### [Libraries](https://github.com/Kibibibit/geoff/wiki/Libraries)
 > **[Utils](https://github.com/Kibibibit/geoff/wiki/Utils)** <br/>
 >> [Alarm](https://github.com/Kibibibit/geoff/wiki/alarm) <br/>
+>>> [`Duration` Alarms](https://github.com/Kibibibit/geoff/wiki/Utils)
+>>> [`DateTime` Alarms](https://github.com/Kibibibit/geoff/wiki/Utils)
+
 >> **Maths** <br/>
 
 >> **Networking** <br/>
