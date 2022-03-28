@@ -1,4 +1,3 @@
-# Alarm
 Alarms are a modification of the standard dart `Timer` class. They can be used like timers, waiting a certain duration until firing a callback, however with a few differences.
 
 There are 2 variants of Alarms, `Duration` alarms and `DateTime` alarms.
