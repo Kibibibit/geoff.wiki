@@ -10,4 +10,4 @@ Repeatedly calling it will just result in getting the same number each time.
 Returns an integer in-between `min` and `max`, inclusive. If `max` is less than `min`, then `min` is set to `max` and vice-versa.
 
 #### `static double doubleInRange(double min, double max)`
-Exactly the same as `[intInRange]()`, but returns a double.
+Exactly the same as [`intInRange`](https://github.com/Kibibibit/geoff/wiki/RandomUtils#static-int-intinrangeint-min-int-max), but returns a double.
