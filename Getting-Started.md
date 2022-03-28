@@ -62,3 +62,42 @@ Instructions taken from [here](https://pub.dev/packages/flutter_appauth#ios-setu
 
 ## Keycloak
 If using keycloak, your client must have `your_custom_scheme` added to its valid redirect urls
+
+# Setup
+
+Some of the libraries in geoff need some initialisation code to be run at the start of the app.
+
+```dart
+void main() {
+  runApp(const MyApp());
+}
+...
+class _MyAppState extends State<MyApp> {
+  @override
+  void initState() {
+    ...
+
+    DeviceOrientation.onOrientationChange = ((orientation) {
+      //What happens when the device changes orientation?
+    });
+    
+    //Call this so that the device actually reacts to to orientation changes
+    DeviceOrientation.initOrientation();
+    //Set the keycloak realm of your project
+    AppAuthHelper.setRealm('$yourRealm');
+    //Set the client id of your project
+    AppAuthHelper.setClientId('$yourClientId');
+    //Set the redirect url of your project. Make sure this matches the scheme you used in your build files
+    //e.g. "my.geoff.app.appauth://oauth/login_success/";
+    AppAuthHelper.setRedirectUrl('$yourRedirectUrl');
+    //The url of your keycloak server
+    AppAuthHelper.setAuthServerUrl('#yourAuthServerUrl');
+
+    //Set this to false if you don't want ansii colours in the log output. This defaults to true
+    Log.setColors($trueOrFalse);
+    ...
+  }
+...
+```
+
+
