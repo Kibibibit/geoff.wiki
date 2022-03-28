@@ -4,6 +4,6 @@ The Utils library contains:
 
 And the following sub-libraries:
 
-- **Maths:** A library containing maths utilities for randomness, standard operations and in the future potentially more advanced maths functions
+- **[Maths](https://github.com/Kibibibit/geoff/wiki/Maths):** A library containing maths utilities for randomness, standard operations and in the future potentially more advanced maths functions
 - **Networking:** A library containing a rest client wrapper, GRPC utilities and a wrapper around Flutter AppAuth
 - **System:** A library containing utilities for logging, sensors and device information
