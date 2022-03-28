@@ -6,7 +6,7 @@
 >> [Android](https://github.com/Kibibibit/geoff/wiki/Getting-Started#android) <br/>
 >> [iOS](https://github.com/Kibibibit/geoff/wiki/Getting-Started#ios) <br/>
 >> [Keycloak](https://github.com/Kibibibit/geoff/wiki/Getting-Started#keycloak) <br/>
-
+>
 > **[Setup](https://github.com/Kibibibit/geoff/wiki/Getting-Started#setup)**
 ***
 ### [Libraries](https://github.com/Kibibibit/geoff/wiki/Libraries)
@@ -16,20 +16,20 @@
 >>> [`DateTime` Alarms](https://github.com/Kibibibit/geoff/wiki/alarm#datetime-alarms) <br/>
 >>> [Tips and Tricks](https://github.com/Kibibibit/geoff/wiki/Alarm#tips-and-tricks) <br/>
 >>> [API](https://github.com/Kibibibit/geoff/wiki/Alarm#api) <br/>
-
+>>
 >> **[Maths](https://github.com/Kibibibit/geoff/wiki/Maths)** <br/>
 >>> [NumberUtils](https://github.com/Kibibibit/geoff/wiki/NumberUtils) <br/>
 >>>> [API](https://github.com/Kibibibit/geoff/wiki/NumberUtils#api) <br/>
-
+>>>
 >>> [RandomUtils](https://github.com/Kibibibit/geoff/wiki/RandomUtils) <br/>
 >>>> [API](https://github.com/Kibibibit/geoff/wiki/RandomUtils#api) <br/>
-
+>>
 >> **Networking** <br/>
 >>> **Auth** <br/>
-
+>>
 >> **System** <br/>
 >>> **Sensors** <br/>
-
+>
 > **Models** <br/>
-
+>
 > **Widgets** <br/>
