@@ -18,6 +18,11 @@
 >>> [API](https://github.com/Kibibibit/geoff/wiki/Alarm#api) <br/>
 
 >> **[Maths](https://github.com/Kibibibit/geoff/wiki/Maths)** <br/>
+>>> [NumberUtils](https://github.com/Kibibibit/geoff/wiki/NumberUtils) <br/>
+>>>> [API](https://github.com/Kibibibit/geoff/wiki/NumberUtils#api) <br/>
+
+>>> [RandomUtils](https://github.com/Kibibibit/geoff/wiki/RandomUtils) <br/>
+>>>> [API](https://github.com/Kibibibit/geoff/wiki/RandomUtils#api) <br/>
 
 >> **Networking** <br/>
 >>> **Auth** <br/>
