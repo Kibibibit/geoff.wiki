@@ -25,6 +25,9 @@
 >>>> [API](https://github.com/Kibibibit/geoff/wiki/RandomUtils#api) <br/>
 >>
 >> **[Networking](https://github.com/Kibibibit/geoff/wiki/Networking)** <br/>
+>>> [GrpcUtils](https://github.com/Kibibibit/geoff/wiki/GrpcUtils) <br/>
+>>>> [API](https://github.com/Kibibibit/geoff/wiki/GrpcUtils#api) <br/>
+>>>
 >>> **Auth** <br/>
 >>
 >> **System** <br/>
