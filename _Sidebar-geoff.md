@@ -17,7 +17,7 @@
 >>> [Tips and Tricks](https://github.com/Kibibibit/geoff/wiki/Alarm#tips-and-tricks) <br/>
 >>> [API](https://github.com/Kibibibit/geoff/wiki/Alarm#api) <br/>
 
->> **Maths** <br/>
+>> **[Maths](https://github.com/Kibibibit/geoff/wiki/Maths)** <br/>
 
 >> **Networking** <br/>
 >>> **Auth** <br/>
