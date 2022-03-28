@@ -34,7 +34,7 @@ The output of this will be:
 5.0
 ```
 #### `static int wrapInt(int val, int min, int max)`
-Exactly the same as [`static double wrapDouble(double val, double min, double max)`](https://github.com/Kibibibit/geoff/wiki/numberutils),
+Exactly the same as [`static double wrapDouble(double val, double min, double max)`](https://github.com/Kibibibit/geoff/wiki/NumberUtils#static-double-wrapdoubledouble-val-double-min-double-max),
 but works with integers instead.
 
 
