@@ -91,7 +91,7 @@ class _MyAppState extends State<MyApp> {
     //e.g. "my.geoff.app.appauth://oauth/login_success/";
     AppAuthHelper.setRedirectUrl('$yourRedirectUrl');
     //The url of your keycloak server
-    AppAuthHelper.setAuthServerUrl('#yourAuthServerUrl');
+    AppAuthHelper.setAuthServerUrl('$yourAuthServerUrl');
 
     //Set this to false if you don't want ansii colours in the log output. This defaults to true
     Log.setColors($trueOrFalse);
