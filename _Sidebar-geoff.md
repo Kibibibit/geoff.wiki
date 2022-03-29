@@ -26,6 +26,8 @@
 >>> [StatusCode](https://github.com/Kibibibit/geoff/wiki/StatusCode) <br/>
 >>>
 >>> **[Auth](https://github.com/Kibibibit/geoff/wiki/Auth)** <br/>
+>>>> [AppAuthHelper](https://github.com/Kibibibit/geoff/wiki/AppAuthHelper) <br/>
+>>>> [Session](https://github.com/Kibibibit/geoff/wiki/Session) <br/>
 >>
 >> **System** <br/>
 >>> **Sensors** <br/>
