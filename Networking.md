@@ -4,4 +4,4 @@ The Networking library contains:
 - **[StatusCode](https://github.com/Kibibibit/geoff/wiki/StatusCode):** A class containing every common http code, and their string names.
 
 And the following sub-libraries:
-- **Auth:** A library containing helper methods and related classes for `flutter_appauth` (Can be found [here](https://pub.dev/packages/flutter_appauth))
+- **[Auth](https://github.com/Kibibibit/geoff/wiki/Auth):** A library containing helper methods and related classes for `flutter_appauth` (Can be found [here](https://pub.dev/packages/flutter_appauth))
