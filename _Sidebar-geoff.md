@@ -15,14 +15,11 @@
 >>
 >> **[Maths](https://github.com/Kibibibit/geoff/wiki/Maths)** <br/>
 >>> [NumberUtils](https://github.com/Kibibibit/geoff/wiki/NumberUtils) <br/>
->>>
 >>> [RandomUtils](https://github.com/Kibibibit/geoff/wiki/RandomUtils) <br/>
 >>
 >> **[Networking](https://github.com/Kibibibit/geoff/wiki/Networking)** <br/>
 >>> [GrpcUtils](https://github.com/Kibibibit/geoff/wiki/GrpcUtils) <br/>
->>>
 >>> [MayRest](https://github.com/Kibibibit/geoff/wiki/MayRest) <br/>
->>>
 >>> [StatusCode](https://github.com/Kibibibit/geoff/wiki/StatusCode) <br/>
 >>>
 >>> **[Auth](https://github.com/Kibibibit/geoff/wiki/Auth)** <br/>
