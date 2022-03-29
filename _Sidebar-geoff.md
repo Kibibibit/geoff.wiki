@@ -25,7 +25,7 @@
 >>>
 >>> [StatusCode](https://github.com/Kibibibit/geoff/wiki/StatusCode) <br/>
 >>>
->>> **Auth** <br/>
+>>> **[Auth](https://github.com/Kibibibit/geoff/wiki/Auth)** <br/>
 >>
 >> **System** <br/>
 >>> **Sensors** <br/>
