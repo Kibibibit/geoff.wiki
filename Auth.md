@@ -1,0 +1,1 @@
+Auth containing helper methods and related classes for `flutter_appauth` (Can be found [here](https://pub.dev/packages/flutter_appauth))
