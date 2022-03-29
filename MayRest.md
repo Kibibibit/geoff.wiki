@@ -26,4 +26,11 @@ Disables the colors for the static `MayRest` `Log` object.
 Makes a get request to `url`. If `quiet`, no logs will show. If `noToken`, regardless of if `userToken` is set, no auth token will be passed. `headers` passed will override `defaultHeaders`
 
 #### `Future<Response> post(String url, dynamic body, {bool quiet, bool noToken, Map<String, String>? headers})`
-Posts `body` to `url`. All other parameters behave the same as [`get`]()
+Posts `body` to `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-bool-notoken-mapstring-string-headers)
+
+#### `static Future<Response> put(String url, dynamic body, {bool quiet, bool noToken, Map<String, String>? headers})`
+Puts `body` at `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-bool-notoken-mapstring-string-headers)
+
+#### `static Future<Response> delete(String url, dynamic body, {bool quiet, bool noToken, Map<String, String>? headers})`
+Deletes `body` at `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-bool-notoken-mapstring-string-headers)
+
