@@ -33,6 +33,6 @@
 >>> **[Sensors](https://github.com/Kibibibit/geoff/wiki/Sensors)** <br/>
 >>>> [OrientationUtils](https://github.com/Kibibibit/geoff/wiki/OrientationUtils) <br/>
 >
-> **Models** <br/>
+> **Models** - Currently Empty <br/>
 >
-> **Widgets** <br/>
+> **Widgets** - Currently Empty <br/>
