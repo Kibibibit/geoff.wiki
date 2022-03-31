@@ -43,9 +43,18 @@ Calls [`logAt`](https://github.com/Kibibibit/geoff/wiki/Log#void-logatlevel-leve
 Calls [`logAt`](https://github.com/Kibibibit/geoff/wiki/Log#void-logatlevel-level-dynamic-message-error-error-stacktrace-stacktrace) at `Level.debug`.
 
 #### `setLogInDebugMode(bool log)`
-If `log` is set to true, logs will still show up even when the app is not in debug mode.
+If `log` is set to `true`, logs will still show up even when the app is not in debug mode.
 
 #### `setMaxLogs(int maxLogs)`
-Sets the amount of logs that will be shown in the [in-app console]()
+Sets the amount of logs that will be shown in the [in-app console](https://github.com/Kibibibit/geoff/wiki/Log#static-void-showloggerbuildcontext-context). Defaults to 100, cannot be less than 0.
+
+#### `setIconSize(double iconSize)`
+Sets the icon size of the icons shown in the [in-app console](https://github.com/Kibibibit/geoff/wiki/Log#static-void-showloggerbuildcontext-context). Defaults to 24.0, cannot be less than 0.
+
+#### `void setColors(bool colors)`
+Setting this to `false` will stop colours from showing up the console. Colours are handled through escape codes so disable colours if your console does not support it.
+
+#### `void setLevel(Level level)`
+Sets the default `Level` used when [`log`](https://github.com/Kibibibit/geoff/wiki/Log#void-logdynamic-message-error-error-stacktrace-stacktrace) is called. Setting this to `Level.nothing` will disable logs.
 
 ### Getters
