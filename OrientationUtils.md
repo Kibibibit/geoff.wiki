@@ -1,7 +1,7 @@
 OrientationUtils is a wrapper for [Native Device Orientation](https://pub.dev/packages/native_device_orientation).
 It allows you to easily access the current orientation of the device.
 
-[`initOrientation`]() needs to be called before it will work.
+[`initOrientation`](https://github.com/Kibibibit/geoff/wiki/OrientationUtils#static-void-initorientationbool-usesensor) needs to be called before it will work.
 
 ***
 
@@ -26,8 +26,8 @@ Starts the listener for the device orientation.
 
 ### Static Fields
 #### `static void Function(EOrientation orientation) onOrientationChange`
-The callback called when the device orientation of the device changes, assuming [`initOrientation`]() has been called.
+The callback called when the device orientation of the device changes, assuming [`initOrientation`](https://github.com/Kibibibit/geoff/wiki/OrientationUtils#static-void-initorientationbool-usesensor) has been called.
 
 ### Static Getters
 #### `static EOrientation get orientation`
-Returns the current `EOrientation` of the device. If [`initOrientation`]() has not been called, this will be `EOrientation.unknown`.
+Returns the current `EOrientation` of the device. If [`initOrientation`](https://github.com/Kibibibit/geoff/wiki/OrientationUtils#static-void-initorientationbool-usesensor) has not been called, this will be `EOrientation.unknown`.
