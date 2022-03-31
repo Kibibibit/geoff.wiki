@@ -1,0 +1,2 @@
+The Sensors library contains:
+- **[OrientationUtils](https://github.com/Kibibibit/geoff/wiki/OrientationUtils):** A wrapper for [Native Device Orientation](https://pub.dev/packages/native_device_orientation)
