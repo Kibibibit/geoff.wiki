@@ -28,4 +28,18 @@ The `Duration` before the token expires at that it will attempt to refresh. Defa
 #### `static void disableColors()`
 Disables the colors for the static `Session` `Log` object.
 
-### 
+#### `static bool onToken(TokenResponse response)`
+Called when `AppAuthHelper` receives a token. Returns true if the token was not null
+
+#### `static void startTokenLoop()`
+Starts the refresh token loop
+
+#### `stopRefreshTokenLoop()`
+Stops the `Alarm` that runs the refresh token loop
+
+#### `static void onLogout()`
+Clears session data
+
+### Static Getters
+#### `static bool get doRefreshToken`
+Returns `true` if the refresh token loop is running
