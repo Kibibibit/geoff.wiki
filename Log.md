@@ -26,8 +26,9 @@ Creates a new `Log` with `name`. `level` sets the initial log level of the `Log`
 Logs `message` to the console, at the currently set `Level`. Optional errors and stacktraces can be included with `error` and `stackTrace`
 
 #### `void logAt(Level level, dynamic message, [Error? error, StackTrace? stackTrace])`
-Same as [`log`](), but you can set the `Level` through `level`.
+Same as [`log`](https://github.com/Kibibibit/geoff/wiki/Log#void-logdynamic-message-error-error-stacktrace-stacktrace), but you can set the `Level` through `level`.
 
-#### 
+#### `void info(dynamic message, [Error? error, StackTrace? stackTrace])`
+
 
 ### Getters
