@@ -16,3 +16,11 @@ Represents each of the possible platforms the app may be running on:
 |`fuchisa`| The app is running Fuchisa |`dart.io.Platform.isFuchisa == true`|
 |`linux`| The app is running on a Linux OS |`dart.io.Platform.isLinux == true`|
 |`unknown`| The device the app is running on could not be recognised | None of the above are true |
+
+### Static Methods
+#### `static Platform getPlatform()`
+Returns a `Platform` based on the device the app is running on.
+
+### Static Getters
+#### `static bool get debugMode`
+Returns true if `flutter foundation` `kDebugMode` is true.
