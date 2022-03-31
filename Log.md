@@ -58,3 +58,20 @@ Setting this to `false` will stop colours from showing up the console. Colours a
 Sets the default `Level` used when [`log`](https://github.com/Kibibibit/geoff/wiki/Log#void-logdynamic-message-error-error-stacktrace-stacktrace) is called. Setting this to `Level.nothing` will disable logs.
 
 ### Getters
+#### `String get name`
+Returns the name of this logger.
+
+#### `Level get level`
+Returns the current `Level` this logger is using.
+
+#### `bool get colors`
+Returns `true` if this logger is using colours.
+
+#### `int get maxLogs`
+Returns the amount of logs being stored in the [in-app console](https://github.com/Kibibibit/geoff/wiki/Log#static-void-showloggerbuildcontext-context).
+
+#### `double get iconSize`
+Returns the icon size shown in the [in-app console](https://github.com/Kibibibit/geoff/wiki/Log#static-void-showloggerbuildcontext-context).
+
+#### `bool get logInDebugMode`
+Returns `true` if the logger will show logs even when the app is in release mode
