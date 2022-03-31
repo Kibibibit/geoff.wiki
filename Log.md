@@ -12,6 +12,8 @@ The various levels that the logger can log at. Logs will be coloured and include
 | `warning` | Yellow | `Icons.warning` |
 | `error` | Red | `Icons.error` |
 | `debug` | Green | `Icons.bug_report` |
+| `nothing` | N/A | N/A |
+Setting the logger to `Level.nothing` will disable logs.
 
 ### Static Methods
 #### `static void showLogger(BuildContext context)`
@@ -29,6 +31,21 @@ Logs `message` to the console, at the currently set `Level`. Optional errors and
 Same as [`log`](https://github.com/Kibibibit/geoff/wiki/Log#void-logdynamic-message-error-error-stacktrace-stacktrace), but you can set the `Level` through `level`.
 
 #### `void info(dynamic message, [Error? error, StackTrace? stackTrace])`
+Calls [`logAt`](https://github.com/Kibibibit/geoff/wiki/Log#void-logatlevel-level-dynamic-message-error-error-stacktrace-stacktrace) at `Level.info`.
 
+#### `void warning(dynamic message, [Error? error, StackTrace? stackTrace])`
+Calls [`logAt`](https://github.com/Kibibibit/geoff/wiki/Log#void-logatlevel-level-dynamic-message-error-error-stacktrace-stacktrace) at `Level.warning`.
+
+#### `void error(dynamic message, [Error? error, StackTrace? stackTrace])`
+Calls [`logAt`](https://github.com/Kibibibit/geoff/wiki/Log#void-logatlevel-level-dynamic-message-error-error-stacktrace-stacktrace) at `Level.error`.
+
+#### `void debug(dynamic message, [Error? error, StackTrace? stackTrace])`
+Calls [`logAt`](https://github.com/Kibibibit/geoff/wiki/Log#void-logatlevel-level-dynamic-message-error-error-stacktrace-stacktrace) at `Level.debug`.
+
+#### `setLogInDebugMode(bool log)`
+If `log` is set to true, logs will still show up even when the app is not in debug mode.
+
+#### `setMaxLogs(int maxLogs)`
+Sets the amount of logs that will be shown in the [in-app console]()
 
 ### Getters
