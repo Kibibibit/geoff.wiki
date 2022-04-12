@@ -25,12 +25,15 @@ Overrides the default headers added to each call.
 #### `static Future<Response> get(String url, {bool quiet, String? token, bool noToken, Map<String,String>? headers})`
 Makes a get request to `url`. If `quiet`, no logs will show. If `noToken`, regardless of tokens set, no auth token will be passed. `headers` passed will be added to `defaultHeaders`. If any headers overlap, they will be overwritten. `token` allows you to use a different token in each request, rather than the token stored in `Session.token`
 
-#### `Future<Response> post(String url, dynamic body, {bool quiet, bool noToken, Map<String, String>? headers})`
-Posts `body` to `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-bool-notoken-mapstring-string-headers)
+#### `Future<Response> post(String url, {Object? body, bool quiet, String? token, bool noToken, Map<String,String>? headers})`
+Posts `body` to `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-string-token-bool-notoken-mapstringstring-headers)
 
-#### `static Future<Response> put(String url, dynamic body, {bool quiet, bool noToken, Map<String, String>? headers})`
-Puts `body` at `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-bool-notoken-mapstring-string-headers)
+#### `static Future<Response> put(String url, {Object? body, bool quiet, String? token, bool noToken, Map<String,String>? headers})`
+Puts `body` at `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-string-token-bool-notoken-mapstringstring-headers)
 
-#### `static Future<Response> delete(String url, dynamic body, {bool quiet, bool noToken, Map<String, String>? headers})`
-Deletes `body` at `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-bool-notoken-mapstring-string-headers)
+#### `static Future<Response> delete(String url, {Object? body, bool quiet, String? token, bool noToken, Map<String,String>? headers})`
+Deletes `body` at `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-string-token-bool-notoken-mapstringstring-headers)
+
+#### `static Future<Respones> patch(String url, {Object? body, bool quiet, String? token, bool noToken, Map<String,String>? headers})
+Makes a patch request to `url`, with body `body`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-string-token-bool-notoken-mapstringstring-headers)
 
