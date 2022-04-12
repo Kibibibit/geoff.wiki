@@ -11,7 +11,7 @@ All requests will try to use the token from [`Session.token`](https://github.com
 #### `static Map<String, String> get defaultHeader`
 These are the default headers added to every api call made. If you pass anything into the `headers` field of a call, these will be overridden. Defaults to:
 ```dart
-static Map<String, String> defaultHeaders = {
+defaultHeaders => {
     'Content-Type': 'application/json',
     'Accept': 'application/json'
   };
