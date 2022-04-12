@@ -5,11 +5,8 @@ It has some useful features like being able to set default headers, and a token,
 ***
 
 ## API
-### Static Fields
-#### `static String? userToken`
-This is the token that will be used when generating the headers for requests. If null, no Authorization header is sent.
-
-#### `static Map<String, String> defaultHeaders`
+### Static Getters
+#### `static Map<String, String> get defaultHeader`
 These are the default headers added to every api call made. If you pass anything into the `headers` field of a call, these will be overridden. Defaults to:
 ```dart
 static Map<String, String> defaultHeaders = {
@@ -22,8 +19,11 @@ static Map<String, String> defaultHeaders = {
 #### `static void disableColors`
 Disables the colors for the static `MayRest` `Log` object.
 
-#### `static Future<Response> get(String url, {bool quiet, bool noToken, Map<String, String>? headers})`
-Makes a get request to `url`. If `quiet`, no logs will show. If `noToken`, regardless of if `userToken` is set, no auth token will be passed. `headers` passed will override `defaultHeaders`
+#### `static void setDefaultHeaders(Map<String, String> headers)`
+Overrides the default headers added to each call.
+
+#### `static Future<Response> get(String url, {bool quiet, String? token, bool noToken, Map<String,String>? headers})`
+Makes a get request to `url`. If `quiet`, no logs will show. If `noToken`, regardless of tokens set, no auth token will be passed. `headers` passed will be added to `defaultHeaders`. If any headers overlap, they will be overwritten. `token` allows you to use a different token in each request, rather than the token stored in `Session.token`
 
 #### `Future<Response> post(String url, dynamic body, {bool quiet, bool noToken, Map<String, String>? headers})`
 Posts `body` to `url`. All other parameters behave the same as [`get`](https://github.com/Kibibibit/geoff/wiki/MayRest#static-futureresponse-getstring-url-bool-quiet-bool-notoken-mapstring-string-headers)
