@@ -35,5 +35,5 @@
 >
 > **Models** - Currently Empty <br/>
 >
-> **Widgets**
+> **[Widgets](https://github.com/Kibibibit/geoff/wiki/Widgets)**
 >> GrepText
